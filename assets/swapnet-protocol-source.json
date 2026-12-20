@@ -1,0 +1,24 @@
+{
+  "source": "https://harvest.aps.org/v2/journals/articles/10.1103/xk9x-3741/fulltext",
+  "doi": "10.1103/xk9x-3741",
+  "authors": [
+    "Zhaoyi Li",
+    "Honghao Fu",
+    "Takuya Isogawa",
+    "Caio Silva",
+    "Isaac Chuang"
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "figure": "4(b)",
+  "pdf_page_zero_based": 7,
+  "clip_pdf_points": [
+    278,
+    48,
+    561,
+    188
+  ],
+  "render_scale": 4,
+  "changes": "Cropped from the published PDF. No content retouched.",
+  "pdf_sha256": "cb65828018c34b781a7cf237200168ca925be1043376455909414b10cdf9d288"
+}

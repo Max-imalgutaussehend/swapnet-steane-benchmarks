@@ -88,4 +88,4 @@ A Top-Down Approach to Error Suppression via Symmetry and Reversibility*,
 PRX Quantum 7, 043047 (2026), [doi:10.1103/xk9x-3741](https://doi.org/10.1103/xk9x-3741).
 The implementation and experiments in this repository are my own.
 
-[MIT license](LICENSE) · [Citation](CITATION.cff) · [Max Rommel](https://maxrommel.de)
+[MIT license (code)](LICENSE) · [Figure credits](assets/SOURCES.md) · [Citation](CITATION.cff) · [Max Rommel](https://maxrommel.de)
