@@ -4,7 +4,9 @@
 
 The SWAP test measures projectors
 
-$$P_\pm=\frac{I\pm S}{2},$$
+$$
+P_\pm=\frac{I\pm S}{2},
+$$
 
 where `S` exchanges two registers. The independent density-matrix reference
 keeps unnormalized branch states. Their traces are their probabilities, so summing
@@ -17,11 +19,15 @@ the labels before the next round, following Algorithm 2 of
 
 For one round on identical inputs, the unconditional output is
 
-$$\rho'=\left(1-\frac{\operatorname{Tr}\rho^2}{2}\right)\rho+\frac{\rho^2}{2}.$$
+$$
+\rho'=\left(1-\frac{\operatorname{Tr}\rho^2}{2}\right)\rho+\frac{\rho^2}{2}.
+$$
 
 For eigenvalues `1-p,p`, this gives
 
-$$F_{\rm out}=1-p+\frac{p(1-p)(1-2p)}2.$$
+$$
+F_{\rm out}=1-p+\frac{p(1-p)(1-2p)}2.
+$$
 
 Tests compare this expression with the projector reference. They check covariance
 between Z and X targets and compare all joint intermediate/final measurement
@@ -36,11 +42,13 @@ correlations between the three readouts from one shot.
 
 The check matrix has columns equal to the binary encodings of 1 through 7:
 
-$$H=\begin{pmatrix}
+$$
+H=\begin{pmatrix}
 1&0&1&0&1&0&1\\
 0&1&1&0&0&1&1\\
 0&0&0&1&1&1&1
-\end{pmatrix}.$$
+\end{pmatrix}.
+$$
 
 Each row defines an X-type stabilizer and a Z-type stabilizer. Since `H Hᵀ=0`
 over `GF(2)`, these generators commute. Six independent generators on seven

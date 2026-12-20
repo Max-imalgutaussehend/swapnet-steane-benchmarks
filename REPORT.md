@@ -18,7 +18,9 @@ Every branch produces an output.
 
 The target states are `|0⟩` and `|+⟩`. Each input copy has the intended state
 
-$$\rho=(1-p)|\psi\rangle\langle\psi|+p|\psi_\perp\rangle\langle\psi_\perp|,$$
+$$
+\rho=(1-p)|\psi\rangle\langle\psi|+p|\psi_\perp\rangle\langle\psi_\perp|,
+$$
 
 where `p=λ/2` for qubit depolarization strength `λ`. The eight pure input patterns
 are prepared separately. Results are combined with probabilities

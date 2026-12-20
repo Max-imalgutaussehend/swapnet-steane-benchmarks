@@ -9,12 +9,12 @@
 [![MIT license](https://img.shields.io/badge/License-MIT-2f7d5c)](LICENSE)
 
 Three-copy SWAPNET on IBM Heron, alongside a Steane `[[7,1,3]]` QEC reference.
-The hardware study asks how much state quality survives the extra gates needed
-for purity amplification.
+The hardware study measures how much target-state overlap survives the extra
+gates that purity amplification adds.
 
 **At 25% injected input error, three rounds improve the `|0⟩` target by
-6.06 percentage points and reduce the `|+⟩` target by 11.84 points on the same
-physical layout.** Both comparisons use the best measured reference qubit.
+6.06 percentage points and reduce the `|+⟩` target by 11.84 points on
+physical layout 1.** Each target is compared with its best measured reference qubit.
 The sign of each effect holds in all three hardware jobs.
 
 | Hardware shots | Circuit variants | Physical layouts | Campaign cost |
