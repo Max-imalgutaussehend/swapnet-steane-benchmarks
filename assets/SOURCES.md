@@ -14,3 +14,6 @@ The original shows four rounds. Our hardware experiment uses one to three.
 
 This third-party figure retains its CC BY 4.0 license. The MIT license covers
 this repository's original code and documentation.
+
+`swapnet-thumb-li-fig4b.png` is a second crop of the same panel, showing its
+first symmetrization box. It uses the same source and CC BY 4.0 attribution.

@@ -20,5 +20,11 @@
   ],
   "render_scale": 4,
   "changes": "Cropped from the published PDF. No content retouched.",
-  "pdf_sha256": "cb65828018c34b781a7cf237200168ca925be1043376455909414b10cdf9d288"
+  "pdf_sha256": "cb65828018c34b781a7cf237200168ca925be1043376455909414b10cdf9d288",
+  "thumbnail_clip_pdf_points": [
+    313,
+    61,
+    361,
+    114
+  ]
 }
