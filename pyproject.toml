@@ -1,7 +1,7 @@
 [project]
 name = "qec-research"
 version = "0.1.0"
-description = "Reproducible experiments in quantum state preparation, QEC and purity amplification"
+description = "SWAPNET hardware benchmarks and Steane-code error-correction experiments"
 readme = "README.md"
 license = "MIT"
 authors = [{name = "Max Rommel"}]
@@ -19,7 +19,7 @@ dependencies = [
 qec-research = "qec_research.cli:main"
 
 [project.urls]
-Repository = "https://github.com/Max-imalgutaussehend/qec-research"
+Repository = "https://github.com/Max-imalgutaussehend/swapnet-steane-benchmarks"
 Study = "https://maxrommel.de/projects/qec/"
 
 [build-system]

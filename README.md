@@ -1,6 +1,6 @@
-# QEC & Quantum Purity Amplification
+# SWAPNET & Steane Benchmarks
 
-[![Checks](https://github.com/Max-imalgutaussehend/qec-research/actions/workflows/checks.yml/badge.svg)](https://github.com/Max-imalgutaussehend/qec-research/actions/workflows/checks.yml)
+[![Checks](https://github.com/Max-imalgutaussehend/swapnet-steane-benchmarks/actions/workflows/checks.yml/badge.svg)](https://github.com/Max-imalgutaussehend/swapnet-steane-benchmarks/actions/workflows/checks.yml)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![MIT license](https://img.shields.io/badge/License-MIT-2f7d5c)](LICENSE)
 
@@ -52,8 +52,8 @@ Python 3.12 and [uv](https://docs.astral.sh/uv/) are required.
 The archived analysis runs without IBM credentials or new QPU jobs.
 
 ```bash
-git clone https://github.com/Max-imalgutaussehend/qec-research.git
-cd qec-research
+git clone https://github.com/Max-imalgutaussehend/swapnet-steane-benchmarks.git
+cd swapnet-steane-benchmarks
 uv sync --frozen
 uv run qec-research reproduce
 uv run pytest -q
