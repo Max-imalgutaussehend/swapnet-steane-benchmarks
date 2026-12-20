@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/overview.svg" alt="Three noisy state copies pass through SWAP tests. A separate Steane-code reference checks syndrome recovery." width="960">
-</p>
-
 # QEC & Quantum Purity Amplification
 
 [![Checks](https://github.com/Max-imalgutaussehend/qec-research/actions/workflows/checks.yml/badge.svg)](https://github.com/Max-imalgutaussehend/qec-research/actions/workflows/checks.yml)
