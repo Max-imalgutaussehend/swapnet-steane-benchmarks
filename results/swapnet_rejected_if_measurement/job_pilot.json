@@ -1,0 +1,67 @@
+{
+  "label": "pilot",
+  "state": "failed",
+  "created": "2026-12-20T11:57:54.120653+00:00",
+  "backend": "ibm_kingston",
+  "shots_per_circuit": 1024,
+  "max_execution_time": 90,
+  "budget_before": {
+    "usage_consumed_seconds": 362,
+    "usage_consumed_ru": 5.603547,
+    "usage_period": {
+      "start_time": "2026-11-22T11:57:53.420Z",
+      "end_time": "2026-12-20T11:57:53.420Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 238,
+    "usage_remaining_ru": 4.396453
+  },
+  "estimated_seconds": 40.402192384,
+  "circuit_sha256": "7e65aaf694d4b409d109f5d753cc3d435f703bcdfc19dd7df57c628bf85f5608",
+  "job_id": "dcjs5gpkg2os73elggjg",
+  "status": "ERROR",
+  "last_checked": "2026-12-20T11:58:34.523929+00:00",
+  "metrics": {
+    "caller": "qiskit",
+    "qiskit_version": "qiskit_ibm_runtime-0.52.1,qiskit-2.6.3*,qiskit_aer-0.18.4*",
+    "timestamps": {
+      "created": "2026-12-20T11:57:55.107277Z",
+      "finished": "2026-12-20T11:57:57.544701Z",
+      "running": "2026-12-20T11:57:56.251783Z"
+    },
+    "usage": {
+      "qpu_charge_time_seconds": 3,
+      "value": 0.035001,
+      "unit": "resource_units",
+      "status": "pending",
+      "details": [
+        {
+          "value": 0.035001,
+          "unit": "resource_units",
+          "metric": {
+            "id": "caffe3ca-729c-5750-8777-df63bbf8bfd9",
+            "value": 3
+          }
+        }
+      ]
+    },
+    "circuits_execution_time_ns": 0
+  },
+  "error": "Job dcjs5gpkg2os73elggjg has failed:\nError code 1524; Failed to execute program: 'Measurements inside if_else instructions are not supported. -- [See Classical feedforward and control flow](https://docs.quantum.ibm.com/guides/classical-feedforward-and-control-flow) for additional information. -- https://ibm.biz/error_codes#1524",
+  "budget_after": {
+    "usage_consumed_seconds": 365,
+    "usage_consumed_ru": 5.638548,
+    "usage_period": {
+      "start_time": "2026-11-22T11:58:34.860Z",
+      "end_time": "2026-12-20T11:58:34.860Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 235,
+    "usage_remaining_ru": 4.361452
+  },
+  "charged_ru": 0.03500100000000028
+}

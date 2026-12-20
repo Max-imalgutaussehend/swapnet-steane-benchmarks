@@ -1,0 +1,18 @@
+{
+  "description": "SHA-256 of archived measurement inputs and job provenance. IBM instance identifiers are replaced by hashes. Joint counts and native circuit bytes are unchanged.",
+  "sha256": {
+    "results/swapnet_pilot/calibration.json": "140c015f5ececebc0e441a64eee44450b98c838d007b8fb2ab8acaed7e721697",
+    "results/swapnet_pilot/circuits.qpy": "299ccaf604da26905f375106a9283dbe5b3322fc9730b1ffca96ee7be453d2e4",
+    "results/swapnet_pilot/counts_final_repeat.json": "66b8dcedaf23e459dfd3698a25ecbcf0718a29ad2d1eae4a0686e58ffcbeadaf",
+    "results/swapnet_pilot/counts_pilot.json": "a0643de826b0f6878c0be20a47170e2de9fcf1bde1bf8f0e942852a2bdd1b213",
+    "results/swapnet_pilot/counts_replication.json": "3ad8d830d85bcba5324f26cf59494a963e77d3316d9dc3b8887d02e19e1e6e55",
+    "results/swapnet_pilot/job_final_repeat.json": "0cca1fd3ccae3466927296739de4519f716120419078660ddf8b429e2d5b2176",
+    "results/swapnet_pilot/job_pilot.json": "a80b29b8eb124f9a42e89b8ce9584e5e0c04e00aed83e3ad8ab1acb4f77d79a7",
+    "results/swapnet_pilot/job_replication.json": "6bc6f9c2b6263b6c2f25a7396049c0bb0b15804460da44f8cdfb36cab97f7f74",
+    "results/swapnet_pilot/plan.json": "524d2d1e7d858132542747b4ad299f17960231e187898d7d44cfa4d7332048bb",
+    "results/swapnet_rejected_if_measurement/calibration.json": "140c015f5ececebc0e441a64eee44450b98c838d007b8fb2ab8acaed7e721697",
+    "results/swapnet_rejected_if_measurement/circuits.qpy": "7e65aaf694d4b409d109f5d753cc3d435f703bcdfc19dd7df57c628bf85f5608",
+    "results/swapnet_rejected_if_measurement/job_pilot.json": "db1c53892566efcb68c522d79d262c7aea30ee69babd1104428a587eb0b45754",
+    "results/swapnet_rejected_if_measurement/plan.json": "4a88a83b1e8f084be8a8d9170f3695ba1cd39749c976f3c33e14a52326684b56"
+  }
+}

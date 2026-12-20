@@ -1,0 +1,2400 @@
+{
+  "created": "2026-12-20T11:56:23.523838+00:00",
+  "profile": "personal-open-plan",
+  "plan": "open",
+  "authorized_ru": 4.396453,
+  "backend": "ibm_kingston",
+  "budget_before": {
+    "usage_consumed_seconds": 362,
+    "usage_consumed_ru": 5.603547,
+    "usage_period": {
+      "start_time": "2026-11-22T11:56:23.644Z",
+      "end_time": "2026-12-20T11:56:23.644Z"
+    },
+    "usage_limit_seconds": 600,
+    "usage_limit_ru": 10,
+    "usage_limit_reached": false,
+    "usage_remaining_seconds": 238,
+    "usage_remaining_ru": 4.396453
+  },
+  "layouts": [
+    [
+      104,
+      106,
+      117,
+      105
+    ],
+    [
+      1,
+      3,
+      16,
+      2
+    ]
+  ],
+  "seed_transpiler": 47,
+  "rep_delay_s": 0.00025,
+  "circuit_sha256": "7e65aaf694d4b409d109f5d753cc3d435f703bcdfc19dd7df57c628bf85f5608",
+  "entries": [
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 0,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "measure": 3
+      },
+      "serial_duration_s": 6.54e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 0,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 3,
+        "measure": 3
+      },
+      "serial_duration_s": 6.635999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0372e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0467999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7007999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7039999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7039999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7071999999999998e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7039999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7071999999999998e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7071999999999998e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 58,
+        "rz": 35,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7103999999999997e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.312e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3151999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3151999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3184e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3151999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3184e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3184e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 82,
+        "rz": 54,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.3216e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 0,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3
+      },
+      "serial_duration_s": 6.731999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 0,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3
+      },
+      "serial_duration_s": 6.731999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 45,
+        "sx": 62,
+        "cz": 30,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7135999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 0,
+      "initial_layout": [
+        104,
+        106,
+        117,
+        105
+      ],
+      "native_operations": {
+        "rz": 66,
+        "sx": 88,
+        "cz": 44,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.331200000000001e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 0,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "measure": 3
+      },
+      "serial_duration_s": 6.54e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 0,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "measure": 3
+      },
+      "serial_duration_s": 6.635999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0372e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 1,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0403999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0436e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 24,
+        "rz": 15,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.0467999999999999e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7863999999999993e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7895999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7895999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7927999999999994e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7895999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7927999999999994e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7927999999999994e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 4,
+        "sx": 71,
+        "rz": 43,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7959999999999993e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4467999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.45e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.45e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4532e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 2,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.45e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4532e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 3,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4532e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "z",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "x": 4,
+        "sx": 104,
+        "rz": 65,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4563999999999995e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 0,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3
+      },
+      "serial_duration_s": 6.731999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 0,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 12,
+        "sx": 6,
+        "measure": 3
+      },
+      "serial_duration_s": 6.731999999999999e-06,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 1,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 25,
+        "sx": 28,
+        "cz": 13,
+        "measure": 4
+      },
+      "serial_duration_s": 1.05e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 2,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 53,
+        "sx": 75,
+        "cz": 36,
+        "measure": 5,
+        "reset": 1,
+        "x": 1,
+        "if_else": 1
+      },
+      "serial_duration_s": 2.7991999999999992e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 0,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 1,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 2,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 3,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 4,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 5,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 6,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    },
+    {
+      "pattern": 7,
+      "basis": "x",
+      "rounds": 3,
+      "layout": 1,
+      "initial_layout": [
+        1,
+        3,
+        16,
+        2
+      ],
+      "native_operations": {
+        "rz": 77,
+        "sx": 110,
+        "cz": 53,
+        "measure": 6,
+        "reset": 2,
+        "x": 1,
+        "if_else": 2
+      },
+      "serial_duration_s": 4.4659999999999996e-05,
+      "active_qubits": 4,
+      "ideal_native_check": true
+    }
+  ],
+  "validation_shots_per_native_circuit": 4096,
+  "estimate_note": "Serial gate durations + default repetition delay; heuristic overhead, not a billing quote",
+  "instance_sha256": "7df9f8c918d4842cd6447707e7418fd5d0a8c8dfcb0ae5c16bd84a5f85173e03"
+}

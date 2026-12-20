@@ -1,0 +1,510 @@
+{
+  "baseline_note": "Three separate unamplified reference qubits. The best observed reference is a conservative sensitivity check, not an unbiased baseline-selection estimator.",
+  "interval_note": "Normal-approximation Bonferroni intervals for 72 fixed comparisons at p=0.1 and p=0.25. Shot noise only.",
+  "points": [
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 1,
+      "input_error_p": 0.1,
+      "fidelity": 0.9207044642857145,
+      "se": 0.0010980254380706042,
+      "baseline": 0.8951302083333333,
+      "baseline_se": 0.0004478894150621257,
+      "gain": 0.025574255952381164,
+      "gain_se": 0.0011858603588849892,
+      "baseline_by_qubit": [
+        0.8902455357142858,
+        0.8997767857142857,
+        0.8953683035714286
+      ],
+      "gain_vs_best_reference": 0.020927678571428854,
+      "simultaneous_gain_lower_bound": 0.01697259119541449,
+      "simultaneous_gain_upper_bound": 0.02488276594744322,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 1,
+      "input_error_p": 0.25,
+      "fidelity": 0.7865757533482143,
+      "se": 0.0011652107664579653,
+      "baseline": 0.7477027529761905,
+      "baseline_se": 0.0004007614053189882,
+      "gain": 0.03887300037202379,
+      "gain_se": 0.0012322036496711123,
+      "baseline_by_qubit": [
+        0.7443638392857144,
+        0.7517857142857143,
+        0.7469587053571428
+      ],
+      "gain_vs_best_reference": 0.0347900390625,
+      "simultaneous_gain_lower_bound": 0.030584771318556248,
+      "simultaneous_gain_upper_bound": 0.03899530680644375,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 2,
+      "input_error_p": 0.1,
+      "fidelity": 0.9236662946428572,
+      "se": 0.0012701167088134326,
+      "baseline": 0.8951302083333333,
+      "baseline_se": 0.0004478894150621257,
+      "gain": 0.028536086309523867,
+      "gain_se": 0.001346774436248238,
+      "baseline_by_qubit": [
+        0.8902455357142858,
+        0.8997767857142857,
+        0.8953683035714286
+      ],
+      "gain_vs_best_reference": 0.023889508928571557,
+      "simultaneous_gain_lower_bound": 0.01938051342949134,
+      "simultaneous_gain_upper_bound": 0.028398504427651773,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 2,
+      "input_error_p": 0.25,
+      "fidelity": 0.7986188616071428,
+      "se": 0.001164779145785246,
+      "baseline": 0.7477027529761905,
+      "baseline_se": 0.0004007614053189882,
+      "gain": 0.050916108630952306,
+      "gain_se": 0.0012317955035026948,
+      "baseline_by_qubit": [
+        0.7443638392857144,
+        0.7517857142857143,
+        0.7469587053571428
+      ],
+      "gain_vs_best_reference": 0.046833147321428514,
+      "simultaneous_gain_lower_bound": 0.042629255375601804,
+      "simultaneous_gain_upper_bound": 0.051037039267255224,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 3,
+      "input_error_p": 0.1,
+      "fidelity": 0.9241801339285715,
+      "se": 0.0013603267526104295,
+      "baseline": 0.8951302083333333,
+      "baseline_se": 0.0004478894150621257,
+      "gain": 0.029049925595238113,
+      "gain_se": 0.0014321640276142708,
+      "baseline_by_qubit": [
+        0.8902455357142858,
+        0.8997767857142857,
+        0.8953683035714286
+      ],
+      "gain_vs_best_reference": 0.024403348214285803,
+      "simultaneous_gain_lower_bound": 0.019601175166345183,
+      "simultaneous_gain_upper_bound": 0.029205521262226423,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "z",
+      "rounds": 3,
+      "input_error_p": 0.25,
+      "fidelity": 0.8051618303571428,
+      "se": 0.001202375053399656,
+      "baseline": 0.7477027529761905,
+      "baseline_se": 0.0004007614053189882,
+      "gain": 0.05745907738095235,
+      "gain_se": 0.0012674050153881652,
+      "baseline_by_qubit": [
+        0.7443638392857144,
+        0.7517857142857143,
+        0.7469587053571428
+      ],
+      "gain_vs_best_reference": 0.05337611607142856,
+      "simultaneous_gain_lower_bound": 0.04905216942099286,
+      "simultaneous_gain_upper_bound": 0.05770006272186426,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 1,
+      "input_error_p": 0.1,
+      "fidelity": 0.9166197544642859,
+      "se": 0.001175697904164676,
+      "baseline": 0.895279017857143,
+      "baseline_se": 0.00045120723894350747,
+      "gain": 0.021340736607142863,
+      "gain_se": 0.0012593067673653767,
+      "baseline_by_qubit": [
+        0.8898325892857143,
+        0.8990178571428572,
+        0.8969866071428572
+      ],
+      "gain_vs_best_reference": 0.017601897321428694,
+      "simultaneous_gain_lower_bound": 0.013273734495842703,
+      "simultaneous_gain_upper_bound": 0.021930060147014686,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 1,
+      "input_error_p": 0.25,
+      "fidelity": 0.78250732421875,
+      "se": 0.0012021979136901506,
+      "baseline": 0.7481863839285715,
+      "baseline_se": 0.0004090124098854353,
+      "gain": 0.034320940290178514,
+      "gain_se": 0.0012698704560392142,
+      "baseline_by_qubit": [
+        0.7446707589285715,
+        0.7513950892857143,
+        0.7484933035714285
+      ],
+      "gain_vs_best_reference": 0.03111223493303572,
+      "simultaneous_gain_lower_bound": 0.026693224375460164,
+      "simultaneous_gain_upper_bound": 0.03553124549061128,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 2,
+      "input_error_p": 0.1,
+      "fidelity": 0.8933412946428573,
+      "se": 0.001790945476582942,
+      "baseline": 0.895279017857143,
+      "baseline_se": 0.00045120723894350747,
+      "gain": -0.0019377232142857581,
+      "gain_se": 0.0018469092215287475,
+      "baseline_by_qubit": [
+        0.8898325892857143,
+        0.8990178571428572,
+        0.8969866071428572
+      ],
+      "gain_vs_best_reference": -0.0056765624999999265,
+      "simultaneous_gain_lower_bound": -0.011979770438900434,
+      "simultaneous_gain_upper_bound": 0.0006266454389005811,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 2,
+      "input_error_p": 0.25,
+      "fidelity": 0.7698207310267857,
+      "se": 0.0014344289136232452,
+      "baseline": 0.7481863839285715,
+      "baseline_se": 0.0004090124098854353,
+      "gain": 0.021634347098214213,
+      "gain_se": 0.0014916023128430228,
+      "baseline_by_qubit": [
+        0.7446707589285715,
+        0.7513950892857143,
+        0.7484933035714285
+      ],
+      "gain_vs_best_reference": 0.01842564174107142,
+      "simultaneous_gain_lower_bound": 0.013270870831382316,
+      "simultaneous_gain_upper_bound": 0.023580412650760524,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 3,
+      "input_error_p": 0.1,
+      "fidelity": 0.8588848214285717,
+      "se": 0.002242119745765881,
+      "baseline": 0.895279017857143,
+      "baseline_se": 0.00045120723894350747,
+      "gain": -0.036394196428571335,
+      "gain_se": 0.002287069943580275,
+      "baseline_by_qubit": [
+        0.8898325892857143,
+        0.8990178571428572,
+        0.8969866071428572
+      ],
+      "gain_vs_best_reference": -0.0401330357142855,
+      "simultaneous_gain_lower_bound": -0.047921706222876184,
+      "simultaneous_gain_upper_bound": -0.03234436520569482,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 0,
+      "basis": "x",
+      "rounds": 3,
+      "input_error_p": 0.25,
+      "fidelity": 0.7436732700892857,
+      "se": 0.001696614411499852,
+      "baseline": 0.7481863839285715,
+      "baseline_se": 0.0004090124098854353,
+      "gain": -0.004513113839285765,
+      "gain_se": 0.0017452196459899483,
+      "baseline_by_qubit": [
+        0.7446707589285715,
+        0.7513950892857143,
+        0.7484933035714285
+      ],
+      "gain_vs_best_reference": -0.007721819196428559,
+      "simultaneous_gain_lower_bound": -0.013723111266150763,
+      "simultaneous_gain_upper_bound": -0.001720527126706355,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 1,
+      "input_error_p": 0.1,
+      "fidelity": 0.923407142857143,
+      "se": 0.0010284599980857328,
+      "baseline": 0.8979092261904761,
+      "baseline_se": 0.000360718261129239,
+      "gain": 0.025497916666666898,
+      "gain_se": 0.0010898842285190695,
+      "baseline_by_qubit": [
+        0.900669642857143,
+        0.9005133928571429,
+        0.8925446428571429
+      ],
+      "gain_vs_best_reference": 0.022737499999999966,
+      "simultaneous_gain_lower_bound": 0.01911065752964405,
+      "simultaneous_gain_upper_bound": 0.02636434247035588,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 1,
+      "input_error_p": 0.25,
+      "fidelity": 0.7884591238839286,
+      "se": 0.0011263466156449969,
+      "baseline": 0.7510230654761905,
+      "baseline_se": 0.0003526091011596106,
+      "gain": 0.037436058407738115,
+      "gain_se": 0.001180249921328329,
+      "baseline_by_qubit": [
+        0.7528459821428573,
+        0.7539620535714285,
+        0.7462611607142857
+      ],
+      "gain_vs_best_reference": 0.034497070312500044,
+      "simultaneous_gain_lower_bound": 0.03030804269165171,
+      "simultaneous_gain_upper_bound": 0.03868609793334838,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 2,
+      "input_error_p": 0.1,
+      "fidelity": 0.9293465401785717,
+      "se": 0.0011207227205677244,
+      "baseline": 0.8979092261904761,
+      "baseline_se": 0.000360718261129239,
+      "gain": 0.03143731398809557,
+      "gain_se": 0.0011773432296101351,
+      "baseline_by_qubit": [
+        0.900669642857143,
+        0.9005133928571429,
+        0.8925446428571429
+      ],
+      "gain_vs_best_reference": 0.02867689732142864,
+      "simultaneous_gain_lower_bound": 0.0247481418612938,
+      "simultaneous_gain_upper_bound": 0.03260565278156348,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 2,
+      "input_error_p": 0.25,
+      "fidelity": 0.8025268554687499,
+      "se": 0.0011020673051279298,
+      "baseline": 0.7510230654761905,
+      "baseline_se": 0.0003526091011596106,
+      "gain": 0.051503789992559446,
+      "gain_se": 0.001157102209509828,
+      "baseline_by_qubit": [
+        0.7528459821428573,
+        0.7539620535714285,
+        0.7462611607142857
+      ],
+      "gain_vs_best_reference": 0.048564801897321375,
+      "simultaneous_gain_lower_bound": 0.04445073665352633,
+      "simultaneous_gain_upper_bound": 0.05267886714111642,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 3,
+      "input_error_p": 0.1,
+      "fidelity": 0.9337745535714286,
+      "se": 0.0012556448126506514,
+      "baseline": 0.8979092261904761,
+      "baseline_se": 0.000360718261129239,
+      "gain": 0.035865327380952494,
+      "gain_se": 0.0013064308475570345,
+      "baseline_by_qubit": [
+        0.900669642857143,
+        0.9005133928571429,
+        0.8925446428571429
+      ],
+      "gain_vs_best_reference": 0.03310491071428556,
+      "simultaneous_gain_lower_bound": 0.02873185665403466,
+      "simultaneous_gain_upper_bound": 0.037477964774536465,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "z",
+      "rounds": 3,
+      "input_error_p": 0.25,
+      "fidelity": 0.8145542689732144,
+      "se": 0.0010925001292913434,
+      "baseline": 0.7510230654761905,
+      "baseline_se": 0.0003526091011596106,
+      "gain": 0.0635312034970239,
+      "gain_se": 0.0011479937764300775,
+      "baseline_by_qubit": [
+        0.7528459821428573,
+        0.7539620535714285,
+        0.7462611607142857
+      ],
+      "gain_vs_best_reference": 0.06059221540178583,
+      "simultaneous_gain_lower_bound": 0.05650761067160029,
+      "simultaneous_gain_upper_bound": 0.06467682013197137,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 1,
+      "input_error_p": 0.1,
+      "fidelity": 0.9207171875000003,
+      "se": 0.0010487432440403823,
+      "baseline": 0.8958184523809524,
+      "baseline_se": 0.00044661615648255385,
+      "gain": 0.024898735119047943,
+      "gain_se": 0.001139880863578117,
+      "baseline_by_qubit": [
+        0.8995089285714286,
+        0.8984375,
+        0.8895089285714286
+      ],
+      "gain_vs_best_reference": 0.0212082589285717,
+      "simultaneous_gain_lower_bound": 0.017330991061226906,
+      "simultaneous_gain_upper_bound": 0.025085526795916493,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 1,
+      "input_error_p": 0.25,
+      "fidelity": 0.7840855189732143,
+      "se": 0.0011438219957388882,
+      "baseline": 0.7492559523809524,
+      "baseline_se": 0.0004140599541796833,
+      "gain": 0.034829566592261885,
+      "gain_se": 0.0012164597829732698,
+      "baseline_by_qubit": [
+        0.751953125,
+        0.7517857142857143,
+        0.7440290178571428
+      ],
+      "gain_vs_best_reference": 0.032132393973214324,
+      "simultaneous_gain_lower_bound": 0.027913364838846322,
+      "simultaneous_gain_upper_bound": 0.0363396387995574,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 2,
+      "input_error_p": 0.1,
+      "fidelity": 0.8001559151785714,
+      "se": 0.0028771015490168805,
+      "baseline": 0.8958184523809524,
+      "baseline_se": 0.00044661615648255385,
+      "gain": -0.09566253720238094,
+      "gain_se": 0.00291155960175755,
+      "baseline_by_qubit": [
+        0.8995089285714286,
+        0.8984375,
+        0.8895089285714286
+      ],
+      "gain_vs_best_reference": -0.09935301339285718,
+      "simultaneous_gain_lower_bound": -0.10923266995656082,
+      "simultaneous_gain_upper_bound": -0.08947335682915354,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 2,
+      "input_error_p": 0.25,
+      "fidelity": 0.7061331612723214,
+      "se": 0.0020170224931393126,
+      "baseline": 0.7492559523809524,
+      "baseline_se": 0.0004140599541796833,
+      "gain": -0.04312279110863104,
+      "gain_se": 0.0020590836271228057,
+      "baseline_by_qubit": [
+        0.751953125,
+        0.7517857142857143,
+        0.7440290178571428
+      ],
+      "gain_vs_best_reference": -0.0458199637276786,
+      "simultaneous_gain_lower_bound": -0.05285222462880523,
+      "simultaneous_gain_upper_bound": -0.03878770282655197,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 3,
+      "input_error_p": 0.1,
+      "fidelity": 0.70941328125,
+      "se": 0.003367052349416841,
+      "baseline": 0.8958184523809524,
+      "baseline_se": 0.00044661615648255385,
+      "gain": -0.18640517113095234,
+      "gain_se": 0.0033965434657817527,
+      "baseline_by_qubit": [
+        0.8995089285714286,
+        0.8984375,
+        0.8895089285714286
+      ],
+      "gain_vs_best_reference": -0.19009564732142858,
+      "simultaneous_gain_lower_bound": -0.20161963536519575,
+      "simultaneous_gain_upper_bound": -0.17857165927766142,
+      "normal_critical_value": 3.3917631405879525
+    },
+    {
+      "layout": 1,
+      "basis": "x",
+      "rounds": 3,
+      "input_error_p": 0.25,
+      "fidelity": 0.6335501534598214,
+      "se": 0.002308059201586884,
+      "baseline": 0.7492559523809524,
+      "baseline_se": 0.0004140599541796833,
+      "gain": -0.11570579892113109,
+      "gain_se": 0.002344905738763323,
+      "baseline_by_qubit": [
+        0.751953125,
+        0.7517857142857143,
+        0.7440290178571428
+      ],
+      "gain_vs_best_reference": -0.11840297154017865,
+      "simultaneous_gain_lower_bound": -0.1263988149683128,
+      "simultaneous_gain_upper_bound": -0.1104071281120445,
+      "normal_critical_value": 3.3917631405879525
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.qpy binary
+*.png binary
+*.pdf binary

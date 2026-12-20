@@ -1,0 +1,22 @@
+{
+  "setting": "Ideal Steane extraction with one deliberately inserted ancilla X fault",
+  "fault": "X on first X-check ancilla after its second CNOT",
+  "propagated_data_qubits": [
+    4,
+    6
+  ],
+  "recorded_syndrome": "000000",
+  "target_overlap_without_fault": 1.0,
+  "target_overlap_with_fault": 0.0,
+  "subsequent_perfect_recovery_syndrome": [
+    2,
+    0
+  ],
+  "subsequent_recovery_x_support": [
+    1,
+    4,
+    6
+  ],
+  "residual_logical_pauli": "X",
+  "note": "The first extraction leaves a weight-two error. A subsequent perfect minimum-weight recovery turns it into a logical X. This is a counterexample for this bare circuit, not for the Steane code or fault-tolerant extraction protocols."
+}

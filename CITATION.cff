@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the implementation or experiment data."
+title: "QEC and Quantum Purity Amplification"
+authors:
+  - family-names: Rommel
+    given-names: Max
+version: 0.1.0
+date-released: 2026-12-20
+url: https://github.com/Max-imalgutaussehend/qec-research
+repository-code: https://github.com/Max-imalgutaussehend/qec-research
+license: MIT
